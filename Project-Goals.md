@@ -11,6 +11,7 @@ Goals for getting project to MVP and beyond.
 
 # Beyond
 * Custom sort nature categories in any order
+* Mark card as "found" if has been found in the wild by user
 * Favorite categories
 * Option to show only favorite categories
 * Option to hide specific categories
